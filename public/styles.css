@@ -99,7 +99,7 @@ body {
   flex: 1;
   min-height: 0;
   display: grid;
-  grid-template-columns: 260px minmax(0, 1fr) 280px;
+  grid-template-columns: 300px minmax(0, 1fr) 280px;
   gap: 0;
   overflow: hidden;
 }
@@ -167,10 +167,14 @@ body {
 
 .kv .addr {
   display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
   align-items: baseline;
   gap: 0;
-  max-width: 70%;
-  overflow: hidden;
+  max-width: 72%;
+  min-width: 0;
+  overflow: visible;
+  text-align: right;
 }
 
 .kv .addr-part {
@@ -187,6 +191,10 @@ body {
   text-decoration-color: transparent;
   text-underline-offset: 0.15em;
   transition: color 0.15s ease, text-decoration-color 0.15s ease, background 0.15s ease;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  text-align: right;
 }
 
 .kv .addr-part:hover,
